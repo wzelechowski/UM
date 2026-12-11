@@ -1,4 +1,4 @@
- from pathlib import Path
+from pathlib import Path
 from db.movie_db import MovieDB
 from repository.movie_repository import MovieRepository
 from util.data_loader import DataLoader
